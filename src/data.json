@@ -9,11 +9,17 @@
     "source": "https://www.iloilo.gov.ph/municipal-directory",
     "phone": "+63333612884",
     "email": "municipalityofdumangas@gmail.com",
-    "address": "Dumangas, Iloilo",
-    "note": "Public directory listing; hindi pa nasubukang tawagan.",
+    "address": "Buenaflor-Embarcadero, Dumangas, Iloilo 5006",
+    "note": "Provincial directory: municipalityofdumangas@gmail.com at (033) 361-2884. Ang municipal public page ay may alternate email na lguofdumangas@gmail.com. Hindi pa nasubukang tawagan; magkaiba ang phone sa LMP directory kaya provincial number ang pinanatili.",
     "period": "",
     "status": "",
-    "reviewed": "2026-11-09"
+    "reviewed": "2026-12-12",
+    "additionalSources": [
+      {
+        "label": "Municipal public page — address at alternate email lguofdumangas@gmail.com",
+        "url": "https://www.facebook.com/lguofdumangas/about"
+      }
+    ]
   },
   {
     "id": 2,
@@ -233,16 +239,18 @@
     "kind": "barangay",
     "category": "Barangay",
     "description": "Barangay sa Dumangas, Iloilo.",
-    "source": "https://psa.gov.ph/classification/psgc/barangays/0603018000",
-    "phone": "",
-    "email": "",
-    "address": "",
-    "note": "Pangalan at LGU lamang ang nakalista. Walang verified contact o hall address. Mga pangalan ayon sa PSA source; tingnan ang source para sa updates.",
+    "source": "https://www.facebook.com/people/Sangguniang-Kabataan-Barangay-Calao/61552883536437/",
+    "phone": "+639465982040",
+    "email": "brgycalaosk@gmail.com",
+    "address": "Barangay Calao, Dumangas, Iloilo (SK page-listed locality; eksaktong hall address hindi pa verified)",
+    "note": "Phone at email mula sa SK-owned public page; walang published office hours sa visible profile. Hindi pa nasubukang tawagan o i-email.",
     "period": "",
     "status": "",
-    "reviewed": "2026-11-08",
+    "reviewed": "2026-12-12",
     "referralUrl": "?view=office&q=Municipal%20Government#portal",
-    "referralLabel": "Dumangas Municipal Government — humingi ng barangay referral (hindi direktang barangay contact)"
+    "referralLabel": "Dumangas Municipal Government — humingi ng barangay referral (hindi direktang barangay contact)",
+    "publicPage": "https://www.facebook.com/people/Sangguniang-Kabataan-Barangay-Calao/61552883536437/",
+    "contactPurpose": "Sangguniang Kabataan inquiries lamang; hindi general barangay hotline."
   },
   {
     "id": 15,
@@ -396,16 +404,18 @@
     "kind": "barangay",
     "category": "Barangay",
     "description": "Barangay sa Dumangas, Iloilo.",
-    "source": "https://psa.gov.ph/classification/psgc/barangays/0603018000",
+    "source": "https://www.facebook.com/people/Brgy-Ilaya-1st-Community/61553686852306/",
     "phone": "",
     "email": "",
     "address": "",
-    "note": "Pangalan at LGU lamang ang nakalista. Walang verified contact o hall address. Mga pangalan ayon sa PSA source; tingnan ang source para sa updates.",
+    "note": "Hall hours ang nakasulat sa barangay community page; walang phone/email o eksaktong hall address sa visible profile.",
     "period": "",
     "status": "",
-    "reviewed": "2026-11-08",
+    "reviewed": "2026-12-12",
     "referralUrl": "?view=office&q=Municipal%20Government#portal",
-    "referralLabel": "Dumangas Municipal Government — humingi ng barangay referral (hindi direktang barangay contact)"
+    "referralLabel": "Dumangas Municipal Government — humingi ng barangay referral (hindi direktang barangay contact)",
+    "publicPage": "https://www.facebook.com/people/Brgy-Ilaya-1st-Community/61553686852306/",
+    "officeHours": "8:00 AM–11:00 AM at 1:00 PM–3:00 PM ayon sa page intro. Walang araw ng linggo na tinukoy—kumpirmahin muna."
   },
   {
     "id": 24,
@@ -956,16 +966,16 @@
   {
     "id": 53,
     "lgu": "dm",
-    "phone": "+63335278092",
+    "phone": "+63333234879",
     "email": "iloilo.dumangas@comelec.gov.ph",
-    "address": "Liga Hall Building, Zamora Street, Dumangas, Iloilo",
-    "reviewed": "2026-11-09",
-    "note": "Kumpirmahin ang kasalukuyang venue bago bumisita: may hiwalay na 2025-election COC filing notice na gumamit ng Liga Hall Extension, Burgos Regidor dahil sa renovation. Hindi ito patunay ng permanenteng relocation.",
+    "address": "Liga Hall Extension Building, Burgos Regidor, Dumangas, Iloilo",
+    "reviewed": "2026-12-12",
+    "note": "Na-update mula sa Region VI COMELEC directory. Hindi pa nasubukang tawagan; kumpirmahin ang voter-service schedule.",
     "name": "COMELEC Office of the Election Officer — Dumangas",
     "kind": "office",
     "category": "National office",
     "description": "Public contact mula sa COMELEC Region VI field-office directory.",
-    "source": "https://www.comelec.gov.ph/?r=ContactInformation%2FFieldOffices%2FCityMunicipalOffices%2Fregion6offices"
+    "source": "https://www.comelec.gov.ph/?r=ContactInformation/FieldOffices/CityMunicipalOffices/region6offices"
   },
   {
     "id": 54,
@@ -973,13 +983,14 @@
     "kind": "office",
     "name": "Public Employment Service Office (PESO)",
     "category": "Serbisyong panlipunan",
-    "description": "Tanggapan na binanggit ng PIA sa livelihood at child-labor prevention coordination ng LGU.",
-    "source": "https://mirror.pia.gov.ph/news/2022/05/16/dole-ties-up-with-lgu-to-help-child-laborers-parents",
+    "description": "Municipal employment facilitation office; may job-fair charter sa public municipal folder.",
+    "source": "https://drive.google.com/file/d/1s56u28t5JXTUm4EBHburwgcf2QO-TpzN/view",
     "phone": "",
     "email": "",
     "address": "",
-    "note": "Historical source: 16 May 2022. Hindi pa verified ang kasalukuyang head, direktang numero, lokasyon at Citizen’s Charter. Municipal government ang maaaring hingan ng referral.",
-    "reviewed": "2026-12-06"
+    "note": "Undated PESO PDF; folder modified 19 March 2025. Hindi pa verified ang direktang phone, office location at kasalukuyang manager.",
+    "reviewed": "2026-12-12",
+    "documentUrl": "https://drive.google.com/file/d/1s56u28t5JXTUm4EBHburwgcf2QO-TpzN/view"
   },
   {
     "id": 55,
@@ -1052,5 +1063,428 @@
     "address": "",
     "note": "Kumpirmahin sa ospital ang outpatient schedule, records-request requirements, fees at release time. Wala pang nakumpirmang service-specific checklist sa source; hindi ito clinical advice.",
     "reviewed": "2026-12-06"
+  },
+  {
+    "id": 60,
+    "lgu": "dm",
+    "kind": "office",
+    "name": "Municipal Mayor’s Office",
+    "category": "Mga tanggapan ng bayan",
+    "description": "May Mayor’s Clearance service checklist sa municipal charter.",
+    "source": "https://drive.google.com/file/d/17nA_AOGcxmhoNhYoalNIvYV_7m9gXwqj/view",
+    "phone": "",
+    "email": "",
+    "address": "Dumangas Municipal Government; kumpirmahin ang eksaktong room.",
+    "reviewed": "2026-12-12",
+    "note": "Charter reference; hindi garantiya ng kasalukuyang personnel, fees o schedule. Kumpirmahin muna bago bumisita.",
+    "documentUrl": "https://drive.google.com/file/d/17nA_AOGcxmhoNhYoalNIvYV_7m9gXwqj/view",
+    "period": "Public charter folder — modified 19 March 2025",
+    "officeHours": "Lunes–Biyernes, 8:00 AM–5:00 PM para sa Mayor’s Clearance (charter)."
+  },
+  {
+    "id": 61,
+    "lgu": "dm",
+    "kind": "office",
+    "name": "Business Permit and Licensing Office (BPLO/BOSS)",
+    "category": "Mga tanggapan ng bayan",
+    "description": "Business permit applications at renewals; office na nasa Municipal Treasurer’s Office charter.",
+    "source": "https://drive.google.com/file/d/1TprMa8mplZx7A-yFscrxofDm_eF4o_J8/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Charter reference; hindi garantiya ng kasalukuyang personnel, fees o schedule. Kumpirmahin muna bago bumisita.",
+    "documentUrl": "https://drive.google.com/file/d/1TprMa8mplZx7A-yFscrxofDm_eF4o_J8/view",
+    "period": "Public charter folder — modified 19 March 2025"
+  },
+  {
+    "id": 62,
+    "lgu": "dm",
+    "kind": "office",
+    "name": "Municipal Civil Registrar’s Office",
+    "category": "Mga tanggapan ng bayan",
+    "description": "Office na nakalista sa municipal civil-registry charter file.",
+    "source": "https://drive.google.com/file/d/1EFmdfKbUTSToBmagniONh4rwkdKjGS7G/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Ang public file na MCRO CICHA 2024 (1).pdf ay isang pahinang petition workflow lamang; kulang ang heading at kumpletong requirements. Hindi ito ginawang step-by-step guide.",
+    "documentUrl": "https://drive.google.com/file/d/1EFmdfKbUTSToBmagniONh4rwkdKjGS7G/view",
+    "period": "Public charter folder — modified 19 March 2025"
+  },
+  {
+    "id": 63,
+    "lgu": "dm",
+    "kind": "office",
+    "name": "Office of the Municipal Agriculturist",
+    "category": "Mga tanggapan ng bayan",
+    "description": "Agriculture office; may complaint-handling process para sa illegal fishing sa charter.",
+    "source": "https://drive.google.com/file/d/1qLbb4s2k-wNluFIu-YiBUuZ3FrHvBz5f/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Charter reference; hindi garantiya ng kasalukuyang personnel, fees o schedule. Kumpirmahin muna bago bumisita.",
+    "documentUrl": "https://drive.google.com/file/d/1qLbb4s2k-wNluFIu-YiBUuZ3FrHvBz5f/view",
+    "period": "Public charter folder — modified 19 March 2025"
+  },
+  {
+    "id": 64,
+    "lgu": "dm",
+    "kind": "office",
+    "name": "Municipal Disaster Risk Reduction and Management Office (MDRRMO)",
+    "category": "Mga tanggapan ng bayan",
+    "description": "Disaster-response at preparedness services ayon sa municipal charter.",
+    "source": "https://drive.google.com/file/d/1eu4NSCNcYKxfYKdDeDtM_0SEw1TPACfC/view",
+    "phone": "+639476045307",
+    "email": "",
+    "address": "Likod ng Municipal Hall, Buenaflor Street, Dumangas, Iloilo",
+    "reviewed": "2026-12-12",
+    "note": "Charter reference; hindi garantiya ng kasalukuyang personnel, fees o schedule. Kumpirmahin muna bago bumisita.",
+    "documentUrl": "https://drive.google.com/file/d/1eu4NSCNcYKxfYKdDeDtM_0SEw1TPACfC/view",
+    "period": "Public charter folder — modified 19 March 2025",
+    "officeHours": "Disaster response: 24/7 ayon sa 2024 charter; training requests: Lunes–Linggo, 8:00 AM–5:00 PM.",
+    "contactPurpose": "MDRRMO disaster response at coordination — charter-listed contact; hindi pa call-tested."
+  },
+  {
+    "id": 65,
+    "lgu": "dm",
+    "kind": "service",
+    "name": "Dumangas municipal Citizen’s Charter — public folder",
+    "category": "Citizen’s Charter",
+    "description": "Direct folder mula sa link na inilathala ng Municipality of Dumangas. May 12 PDFs, karamihan may 2024 sa filename o walang edition date.",
+    "source": "https://drive.google.com/drive/folders/1k0BTEJZz_fAJa5VxivIoP1oQrANfsXN-",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Ang review date ay petsa ng pag-check, hindi edition year. Mahalaga: ang file na MSWDOcicha-new-edited-jan.-9-2024.pdf ay MDRRMO emergency-response content ang laman; hindi pa nakumpirma ang tamang MSWDO charter. Huwag umasa sa filename lamang.",
+    "documentUrl": "https://drive.google.com/drive/folders/1k0BTEJZz_fAJa5VxivIoP1oQrANfsXN-",
+    "period": "Folder files modified 19 March 2025",
+    "additionalSources": [
+      {
+        "label": "Municipal page na naglathala ng charter short link",
+        "url": "https://www.facebook.com/lguofdumangas"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "lgu": "dm",
+    "kind": "service",
+    "name": "Mayor’s Clearance — Dumangas",
+    "category": "Citizen’s Charter",
+    "description": "Para sa employment, scholarship at license requirements; available sa Mayor’s Office.",
+    "source": "https://drive.google.com/file/d/17nA_AOGcxmhoNhYoalNIvYV_7m9gXwqj/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Undated Mayor’s Office PDF, p. 1; Lunes–Biyernes 8:00 AM–5:00 PM. Kumpirmahin ang kasalukuyang requirements at schedule. Huwag magsumite ng personal na dokumento sa community website na ito.",
+    "documentUrl": "https://drive.google.com/file/d/17nA_AOGcxmhoNhYoalNIvYV_7m9gXwqj/view",
+    "requirements": [
+      "Barangay Clearance — 1 original copy.",
+      "Police Clearance — 1 original copy.",
+      "Official Receipt mula sa Municipal Treasurer — 1 original copy.",
+      "Data Privacy Consent Form mula sa Data Privacy Officer/Mayor’s Office."
+    ],
+    "steps": [
+      "Ihanda at isumite ang kumpletong requirements sa Mayor’s Office.",
+      "Hintayin ang review, preparation at approval ng clearance.",
+      "Kunin ang clearance at pumirma sa receiving copy."
+    ],
+    "fee": "Walang singil sa agency-action column; kailangan pa rin ng Official Receipt. Walang halaga ng receipt sa PDF—itanong muna sa Treasurer.",
+    "processingTime": "19 minuto sa charter; hindi kasama ang pagkuha ng prerequisite clearances at receipt.",
+    "period": "Public municipal charter; folder modified 19 March 2025"
+  },
+  {
+    "id": 67,
+    "lgu": "dm",
+    "kind": "service",
+    "name": "Business permit renewal — Dumangas BPLO",
+    "category": "Citizen’s Charter",
+    "description": "Checklist para sa single proprietorship, corporation at cooperative renewal.",
+    "source": "https://drive.google.com/file/d/1TprMa8mplZx7A-yFscrxofDm_eF4o_J8/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "BPLO CiCha2024.pdf pp. 4–5. Historical fee schedule—kumpirmahin ang kasalukuyang assessment at renewal deadline. Kumpirmahin ang kasalukuyang requirements at schedule. Huwag magsumite ng personal na dokumento sa community website na ito.",
+    "documentUrl": "https://drive.google.com/file/d/1TprMa8mplZx7A-yFscrxofDm_eF4o_J8/view",
+    "requirements": [
+      "Annual Inspection Report mula sa Municipal Engineer — 1 original.",
+      "Barangay inspection report kung saan naroon ang negosyo — 1 original.",
+      "Sputum at stool laboratory results — tig-isang original.",
+      "Undertaking at Data Privacy Consent mula BPLO — 2 originals.",
+      "Sworn declaration of gross income — 1 original.",
+      "Cedula — 1 original.",
+      "Larawan ng establishment na naka-print sa bond paper — 1 original.",
+      "Long folder at kumpletong Unified Application Form."
+    ],
+    "steps": [
+      "Isumite sa BPLO ang Unified Application Form at prerequisite requirements.",
+      "Hintayin ang assessment at Tax Order of Payment.",
+      "Bayaran sa Municipal Treasurer ang business tax, fees at charges; dadaan sa backroom processing ang mga clearance.",
+      "Ipakita ang Official Receipt at kunin ang business permit."
+    ],
+    "fee": "Business tax at Mayor’s Permit batay sa 2011 municipal revenue code; may clearance at service fees. Tingnan ang table sa PDF p. 5; hindi fixed total.",
+    "processingTime": "7 oras sa charter pp. 4–5; depende sa kumpletong requirements at clearance processing.",
+    "period": "Public municipal charter; folder modified 19 March 2025"
+  },
+  {
+    "id": 68,
+    "lgu": "dm",
+    "kind": "service",
+    "name": "PESO job fair — paghahanda ng jobseeker",
+    "category": "Citizen’s Charter",
+    "description": "Employment facilitation para sa jobseekers, graduates, displaced workers at naghahanap ng career advancement.",
+    "source": "https://drive.google.com/file/d/1s56u28t5JXTUm4EBHburwgcf2QO-TpzN/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Undated PESO job-fair PDF p. 1. Walang kasalukuyang job-fair date na ipinapalagay sa gabay. Kumpirmahin ang kasalukuyang requirements at schedule. Huwag magsumite ng personal na dokumento sa community website na ito.",
+    "documentUrl": "https://drive.google.com/file/d/1s56u28t5JXTUm4EBHburwgcf2QO-TpzN/view",
+    "requirements": [
+      "Registration form mula PESO.",
+      "Biodata o resume.",
+      "Diploma o Transcript of Records mula sa paaralan.",
+      "2×2 picture.",
+      "Authenticated birth certificate mula PSA, ayon sa charter checklist."
+    ],
+    "steps": [
+      "Abangan ang job-vacancy at job-fair announcements ng PESO.",
+      "Ihanda ang documents at kumpirmahin sa PESO ang event schedule, registration at employer-specific requirements."
+    ],
+    "fee": "Wala sa charter.",
+    "processingTime": "1 araw at 1 oras ang nakatalang employer-coordination/background-check process; hindi ito applicant waiting time o garantiya ng hiring.",
+    "period": "Public municipal charter; folder modified 19 March 2025"
+  },
+  {
+    "id": 69,
+    "lgu": "dm",
+    "kind": "service",
+    "name": "Request for disaster-preparedness training — MDRRMO",
+    "category": "Citizen’s Charter",
+    "description": "Para sa training, seminar o symposium requests mula sa tao, ahensiya o organisasyon.",
+    "source": "https://drive.google.com/file/d/1eu4NSCNcYKxfYKdDeDtM_0SEw1TPACfC/view",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "MDRRMO-CiCha-2024.pdf p. 1. Maaaring magbago ang actual schedule at availability. Kumpirmahin ang kasalukuyang requirements at schedule. Huwag magsumite ng personal na dokumento sa community website na ito.",
+    "documentUrl": "https://drive.google.com/file/d/1eu4NSCNcYKxfYKdDeDtM_0SEw1TPACfC/view",
+    "requirements": [
+      "Letter request para sa disaster preparedness/preventive mitigation, addressed to the Mayor, attention MDRRMO Head of Office."
+    ],
+    "steps": [
+      "Isumite ang letter request para sa approval at schedule coordination.",
+      "Mag-follow up sa MDRRMO para sa confirmation o final schedule.",
+      "Tanggapin ang approval o confirmation bago ituloy ang activity."
+    ],
+    "fee": "Wala sa charter.",
+    "processingTime": "1 araw o depende sa available schedule, kasunod ang 30 minuto–1 oras na coordination. Ang total row ay 1 araw at 30 minuto.",
+    "period": "Public municipal charter; folder modified 19 March 2025"
+  },
+  {
+    "id": 70,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Carlo Oliver Dona Diasnes",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Jasmin Golez Ocampo",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Randy Belandres Suspeñe",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Almar Deloso Marfito",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Joel Dona Diasnes",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Wilhelm Jimenea Divinagracia Jr.",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Zake Querubin Nales Derequito",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "lgu": "dm",
+    "kind": "official",
+    "name": "Francisco Tamara Tamisen",
+    "category": "Sangguniang Bayan — election reference",
+    "description": "Municipal councilor reference mula sa 2025 election reporting.",
+    "source": "https://ph.rappler.com/elections/2025/local-race/iloilo/dumangas",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "reviewed": "2026-12-12",
+    "note": "Top-eight result; current incumbency, proclamation at ex officio roster hindi pa verified.",
+    "period": "2025 partial/unofficial tally — 100% precincts reporting",
+    "additionalSources": [
+      {
+        "label": "COMELEC — full name sa candidate list; hindi proof of election",
+        "url": "https://www.comelec.gov.ph/php-tpls-attachments/2025NLE/COC_2025NLE/CLC2025_R6/3018_Certified_Candidate_List_20241107_125813.pdf"
+      },
+      {
+        "label": "Honorable Ko — 2025 elected-official reference",
+        "url": "https://serbisyobarangay.com/honorableko/town/iloilo/dumangas"
+      }
+    ]
   }
 ]
